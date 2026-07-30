@@ -1,6 +1,6 @@
 {
   "name": "bitrise-wait-build-action",
-  "version": "1.0.0",
+  "version": "1.0.6",
   "description": "A GitHub Action to wait for a Bitrise build to finish",
   "main": "dist/index.ts",
   "scripts": {
@@ -19,8 +19,7 @@
   "license": "MIT",
   "dependencies": {
     "@actions/core": "^1.11.1",
-    "@actions/github": "^6.0.0",
-    "node-fetch": "^3.3.1"
+    "@actions/github": "^6.0.0"
   },
   "devDependencies": {
     "@github/local-action": "github:github/local-action",
@@ -31,6 +30,15 @@
     "ts-jest": "^29.3.1"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=24"
+  },
+  "overrides": {
+    "undici": "6.27.0",
+    "brace-expansion": "^1.1.12",
+    "@actions/http-client": "^2.2.3",
+    "@babel/core": "7.29.7",
+    "esbuild": "0.28.1",
+    "fast-xml-builder": "1.2.0",
+    "fast-xml-parser": "5.9.3"
   }
 }
